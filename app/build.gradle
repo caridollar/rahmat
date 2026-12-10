@@ -3,15 +3,15 @@ plugins {
 }
 
 android {
-    namespace 'com.contoh.aplikasiku'
+    namespace 'com.rahmat.perekam'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.lucky.aplikasiku"
+        applicationId "com.rahmatperekam"
         minSdk 24
         targetSdk 34
         versionCode 1
-        versionName "1.0.0"
+        versionName "0"
     }
 
     buildTypes {

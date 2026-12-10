@@ -1,3 +1,3 @@
-# Kurir kekaisaran.
+# Perekam.
 
 Dibangun otomatis menggunakan Lucky APK Builder & GitHub Actions.
