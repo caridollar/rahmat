@@ -1,2 +1,3 @@
-# rahmat
-Workspace build APK oleh Lucky APK Builder (GitHub Actions)
+# Kurir kekaisaran.
+
+Dibangun otomatis menggunakan Lucky APK Builder & GitHub Actions.
