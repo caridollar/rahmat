@@ -3,15 +3,15 @@ plugins {
 }
 
 android {
-    namespace 'com.rahmat.perekam'
+    namespace 'com.rahmat.aplikasicatatan'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.rahmatperekam"
+        applicationId "com.rahmat.aplikasicatatan"
         minSdk 24
         targetSdk 34
         versionCode 1
-        versionName "0"
+        versionName "1.0.0"
     }
 
     buildTypes {
