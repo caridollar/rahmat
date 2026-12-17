@@ -2195,4 +2195,4 @@ public class MainActivity extends Activity {
         }
         List<File> all = new ArrayList<>();
         collectFiles(docRoot(), all);
-        l.addView(tv("Catatan: " + nc + " (" + nw + " kata)\nFavo
+        l.addView(tv("Catatan: " + nc + " (" + nw + " kata
