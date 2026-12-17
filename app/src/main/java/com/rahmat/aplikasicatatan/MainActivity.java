@@ -456,7 +456,6 @@ public class MainActivity extends Activity {
         sv.addView(l);
         TextView h = tv(title, 22);
         h.setTypeface(null, Typeface.BOLD);
-        if (Build.VERSION.SDK_INT >= 28) h.setAccessibilityHeading(true);
         l.addView(h);
         setContentView(sv);
         backAction = back;
@@ -945,7 +944,9 @@ public class MainActivity extends Activity {
                     transformText(x -> {
                         List<String> ln = new ArrayList<>(Arrays.asList(x.split("\n", -1)));
                         Collections.sort(ln, String.CASE_INSENSITIVE_ORDER);
-                        return String.join("\n", ln);
+                        StringBuilder jb = new StringBuilder();
+                        for (int q = 0; q < ln.size(); q++) { if (q > 0) jb.append("\n"); jb.append(ln.get(q)); }
+                        return jb.toString();
                     }, "Baris diurutkan");
                     break;
                 case 17:
@@ -2194,5 +2195,4 @@ public class MainActivity extends Activity {
         }
         List<File> all = new ArrayList<>();
         collectFiles(docRoot(), all);
-        l.addView(tv("Catatan: " + nc + " (" + nw + " kata)\nFavorit: " + fav + "\nDi Sampah: " + trash
-                + "\nNovel dan cerita: " + novels.length(
+        l.addView(tv("Catatan: " + nc + " (" + nw + " kata)\nFavo
